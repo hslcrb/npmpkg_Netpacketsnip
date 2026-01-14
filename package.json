@@ -1,0 +1,22 @@
+{
+  "name": "net-packet-snip",
+  "version": "1.0.0",
+  "description": "A powerful network sniffing and logging tool for web applications. / 웹 애플리케이션을 위한 강력한 네트워크 스니핑 및 로깅 도구.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "network",
+    "sniffing",
+    "fetch",
+    "xhr",
+    "logging",
+    "markdown",
+    "csv",
+    "react",
+    "spa"
+  ],
+  "author": "Rheehose (Rhee Creative)",
+  "license": "MIT"
+}
